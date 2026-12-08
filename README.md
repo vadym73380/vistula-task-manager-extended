@@ -114,5 +114,5 @@ curl -X PATCH "$URL/tasks?id=eq.1" -H "apikey: $KEY" -H "Authorization: Bearer $
 
 ## Team collaboration (Pull Requests)
 
-- Partner's PR in this repository (`statistics.html`): pending – partner's Pull Request not submitted yet
-- My PR in partner's repository: https://github.com/EmirShadybekov73429/vistula-task-manager-extended/pull/1 (submitted, awaiting merge)
+- Partner's PR in this repository (`statistics.html`): https://github.com/vadym73380/vistula-task-manager-extended/pull/1
+- My PR in partner's repository: https://github.com/EmirShadybekov73429/vistula-task-manager-extended/pull/1
